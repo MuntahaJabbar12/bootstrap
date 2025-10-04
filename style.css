@@ -1,0 +1,93 @@
+      body {
+            background-color: #1A1A1A;
+            color: #E0E0E0;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+        }
+
+        :root {
+            --bs-primary: #00BFFF;
+            --bs-light-bg: #2A2A2A;
+            --bs-dark-bg: #222222;
+        }
+
+        section {
+            padding: 100px 0;
+            border-bottom: 5px solid #333333;
+        }
+        
+        .navbar-light {
+            background-color: #1A1A1A !important;
+            border-bottom: 3px solid var(--bs-primary);
+        }
+        .navbar-light .navbar-nav .nav-link {
+            color: #E0E0E0;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        .navbar-light .navbar-nav .nav-link:hover {
+            color: var(--bs-primary);
+        }
+        .navbar-brand {
+            color: var(--bs-primary) !important;
+            font-weight: 900 !important;
+        }
+
+        .btn-custom-primary {
+            background-color: var(--bs-primary);
+            border-color: var(--bs-primary);
+            color: #1A1A1A;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border-radius: 0; 
+        }
+
+        .btn-custom-primary:hover {
+            background-color: #0099CC;
+            border-color: #0099CC;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 191, 255, 0.3);
+        }
+
+        .card {
+            border: 1px solid #444444;
+            border-radius: 4px;
+            overflow: hidden;
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+            background-color: var(--bs-light-bg);
+        }
+        .card:hover {
+            box-shadow: 0 8px 20px rgba(0, 191, 255, 0.15);
+            transform: translateY(-5px);
+        }
+        .card-header-accent {
+            background-color: var(--bs-primary);
+            color: #1A1A1A;
+            padding: 0.5rem 1rem;
+            font-weight: bold;
+        }
+
+        #hero {
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            text-align: left;
+            background-color: var(--bs-dark-bg);
+        }
+        
+        .form-control {
+            background-color: #3A3A3A;
+            color: #E0E0E0;
+            border: 1px solid #555;
+        }
+        .form-control:focus {
+            border-color: var(--bs-primary);
+            box-shadow: 0 0 0 0.25rem rgba(0, 191, 255, 0.35);
+            background-color: #3A3A3A;
+            color: #E0E0E0;
+        }
+        .input-group-text {
+            background-color: #4A4A4A;
+            border-color: #555;
+            color: #E0E0E0;
+        }
